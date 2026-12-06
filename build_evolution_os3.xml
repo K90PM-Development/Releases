@@ -2,30 +2,30 @@
 <manifest>
   <!-- device -->
   <project path="device/xiaomi/myron"
-           name="Evolution-X-Devices/device_xiaomi_myron"
-           revision="cnb" />
+           name="K90PM-Development/android_device_xiaomi_myron-os3"
+           revision="cnb-prebuilt" />
 
   <project path="device/xiaomi/myron-miuicamera"
-           name="Evolution-X-Devices/device_xiaomi_myron-miuicamera"
-           revision="cnb" />
+           name="K90PM-Development/android_device_xiaomi_myron-miuicamera-os3"
+           revision="main" />
 
   <project path="device/xiaomi/sm8850-common"
-           name="Evolution-X-Devices/device_xiaomi_sm8850-common"
-           revision="cnb" />
+           name="K90PM-Development/android_device_xiaomi_sm8850-common-os3"
+           revision="cnb-prebuilt" />
 
   <project path="hardware/xiaomi"
            name="Evolution-X-Devices/hardware_xiaomi"
            revision="cnb" />
   
   <project path="kernel/xiaomi/myron-prebuilt"
-           name="Evolution-X-Devices/kernel_xiaomi_myron-prebuilt"
-           revision="cnb" />
+           name="K90PM-Development/android_kernel_xiaomi_myron-prebuilt"
+           revision="main" />
 
   <project path="packages/apps/ViPER4AndroidFX"
            name="Evolution-X-Devices/packages_apps_ViPER4AndroidFX"
            revision="cnb" />
   
   <project path="vendor/xiaomi/myron-miuicamera"
-           name="Evolution-X-Devices/vendor_xiaomi_myron-miuicamera"
+           name="K90PM-Development/android_vendor_xiaomi_myron-miuicamera-os3"
            revision="cnb" />
 </manifest>
