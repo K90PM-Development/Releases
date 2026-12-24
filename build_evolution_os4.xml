@@ -17,7 +17,7 @@
 
   <project path="hardware/xiaomi"
            name="Evolution-X-Devices/hardware_xiaomi"
-           revision="cnb" />
+           revision="cnb-q2" />
   
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850"
            name="K90PM-Development/android_kernel_xiaomi_sm8850"
