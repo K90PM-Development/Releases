@@ -21,15 +21,15 @@
   
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850"
            name="K90PM-Development/android_kernel_xiaomi_sm8850"
-           revision="lineage-24.0" />
+           revision="lineage-24.2" />
 
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees"
            name="K90PM-Development/android_kernel_xiaomi_sm8850-devicetrees"
-           revision="lineage-24.0" />
+           revision="lineage-24.2" />
 
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules"
            name="K90PM-Development/android_kernel_xiaomi_sm8850-modules"
-           revision="lineage-24.0" />
+           revision="lineage-24.2" />
 
   <project path="packages/apps/ViPER4AndroidFX"
            name="Evolution-X-Devices/packages_apps_ViPER4AndroidFX"
