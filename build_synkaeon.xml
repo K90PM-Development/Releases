@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <include name="manifests/snippets/kernel-6.12.xml" />
+  
+  <!-- device -->
+  <project path="device/xiaomi/myron"
+           name="Synkaeon-Devices/device_xiaomi_myron"
+           revision="cnb" />
+
+  <project path="device/xiaomi/myron-miuicamera"
+           name="Synkaeon-Devices/device_xiaomi_myron-miuicamera"
+           revision="cnb-leica" />
+
+  <project path="device/xiaomi/sm8850-common"
+           name="Synkaeon-Devices/device_xiaomi_sm8850-common"
+           revision="cnb" />
+
+  <project path="hardware/xiaomi"
+           name="Synkaeon-Devices/hardware_xiaomi"
+           revision="cnb" />
+  
+  <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850"
+           name="Synkaeon-Devices/kernel_xiaomi_sm8850"
+           revision="cnb" />
+
+  <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees"
+           name="Synkaeon-Devices/kernel_xiaomi_sm8850-devicetrees"
+           revision="cnb" />
+
+  <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules"
+           name="Synkaeon-Devices/kernel_xiaomi_sm8850-modules"
+           revision="cnb" />
+</manifest>
